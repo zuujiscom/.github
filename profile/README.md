@@ -1,133 +1,73 @@
-## 👋 About Zuujis
+<div align="center">
 
-Zuujis brings together websites, creative tools and games. The hub connects people with the services, communities and projects across the Zuujis ecosystem.
+# Zuujis
 
-- 🌍 **[Zuujis](https://zuujis.com)** is the hub for the ecosystem, bringing its sites and services together
-- 🦀 Built with **Rust** — every Zuujis website is now Rust, from the web server up, built with security first
-- 📻 **[Zuujis Radio](https://radio.zuujis.com)**, internet radio with an equalizer that follows you from site to site and game to game
-- 🍎 Native **macOS** utilities in Swift and C
-- 🎮 Browser games — [Machine Guardian](https://machine.zuujis.com) is a Rust + Bevy game that runs in the browser
-- 🎨 [Zuujis Craft](https://github.com/zuujis-craft) hosts our Craft app forks and contributions to the [Storytold](https://github.com/storytold) projects
-- 🎁 [Zuujis CC0](https://github.com/zuujis-cc0) shares a catalogue and mirrors of public-domain creative assets
+**A connected home for ideas, creativity and everyday tools.**
 
-## 🌐 Websites
+[Explore Zuujis](https://zuujis.com) · [Discover Visions](https://visions.zuujis.com) · [Browse our projects](https://zuujis.com/open-source)
+
+</div>
+
+---
+
+## One hub, many places to explore
+
+[**zuujis.com**](https://zuujis.com) is the hub for the Zuujis ecosystem. It brings our sites, services and shared account together in one place.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌍 <a href="https://zuujis.com">zuujis.com</a></h3>
-      The hub for the Zuujis ecosystem: access its sites, services and shared account from one place.
-    </td>
-    <td width="50%" valign="top">
-      <h3>📻 <a href="https://radio.zuujis.com">radio.zuujis.com</a></h3>
-      Tens of thousands of internet radio stations by channel, genre and place, with a 10-band equalizer and a live spectrum. The music keeps playing as you move between the Zuujis sites and games.
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>💡 <a href="https://visions.zuujis.com">visions.zuujis.com</a></h3>
+      <h3>💡 <a href="https://visions.zuujis.com">Visions</a></h3>
       Share visions for a better world and develop ideas with other people.
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <h3>🕹️ <a href="https://games.zuujis.com">games.zuujis.com</a></h3>
-      Free browser games — arcade, puzzle, card, board and racing — with leaderboards and gamepad support.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🔮 <a href="https://tarot.zuujis.com">tarot.zuujis.com</a></h3>
-      Tarot readings, today's card, and all 78 cards written for love, work, health, spirit and timing.
+      <h3>🎨 <a href="https://craft.zuujis.com">Craft</a></h3>
+      Creative apps for images, documents, video, audio and more, right in your browser.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 <a href="https://machine.zuujis.com">machine.zuujis.com</a></h3>
-      Machine Guardian — protect Earth from all threats. Rust + Bevy, compiled to WebAssembly.
+      <h3>📻 <a href="https://radio.zuujis.com">Radio</a></h3>
+      Discover internet radio stations and keep listening as you explore Zuujis.
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 <a href="https://craft.zuujis.com">craft.zuujis.com</a></h3>
-      ArtCraft's open-source creative apps running in your browser: images, video, vector, layout, documents, spreadsheets, slides, CAD and audio.
+      <h3>🕹️ <a href="https://games.zuujis.com">Games</a></h3>
+      Play free browser games, from arcade and racing to puzzles and cards.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔮 <a href="https://tarot.zuujis.com">Tarot</a></h3>
+      Explore readings, a daily card and a library of all 78 cards.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 <a href="https://machine.zuujis.com">Machine Guardian</a></h3>
+      Protect Earth in a browser game built with Rust and Bevy.
     </td>
   </tr>
 </table>
 
-## 🚀 Public projects
+## Creative work, shared openly
 
-The macOS apps also have pages on [zuujis.com/open-source](https://zuujis.com/open-source).
+🎨 **[Zuujis Craft](https://github.com/zuujis-craft)** is home to our Craft app forks and supporting tools, built on the open-source work of [Storytold](https://github.com/storytold).
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/zuujiscom/zuujis-media-player">zuujis-media-player</a></h3>
-      Lossless music player for macOS with a system-wide equalizer and a visualizer: FLAC, ALAC, WAV, AIFF, MP3 and AAC, a library with playlists and tag editing, and a 10, 15 or 31 band EQ for everything the Mac plays.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎚️ <a href="https://github.com/zuujiscom/AudioEqualizer">AudioEqualizer</a></h3>
-      System-wide equalizer, amplifier and audio visualizer for macOS, built on Core Audio process taps.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎧 <a href="https://github.com/zuujiscom/XboxHeadsetBridge">XboxHeadsetBridge</a></h3>
-      Makes the PDP LVL50 Wireless Xbox headset work on macOS — speakers and microphone.
-      <br /><br />
-      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>🟢 <a href="https://github.com/zuujis-craft/green-fork-sync">green-fork-sync</a></h3>
-      GitHub Action that keeps your forks up to date, but only moves them to upstream commits whose CI checks all passed. On the <a href="https://github.com/marketplace/actions/green-fork-sync">GitHub Marketplace</a>.
-      <br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-    </td>
-  </tr>
-</table>
+🎁 **[Zuujis CC0](https://github.com/zuujis-cc0)** brings together public-domain art, models, textures and sounds. Explore the [asset catalogue](https://github.com/zuujis-cc0/cc0-catalog).
 
-## 🛠️ Technologies
+## Open-source projects
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Web</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white" alt="Axum" />
-      <img src="https://img.shields.io/badge/Leptos-EF3939?style=flat-square&logo=rust&logoColor=white" alt="Leptos" />
-      <img src="https://img.shields.io/badge/Web_Audio-FF6F00?style=flat-square&logo=html5&logoColor=white" alt="Web Audio" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Games</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Bevy-232326?style=flat-square&logo=bevy&logoColor=white" alt="Bevy" />
-      <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Platforms</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" alt="macOS" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-    </td>
-  </tr>
-</table>
+| Project | What it does |
+| --- | --- |
+| [Zuujis Media Player](https://github.com/zuujiscom/zuujis-media-player) | A native macOS music player with an equalizer and visualizer. |
+| [AudioEqualizer](https://github.com/zuujiscom/AudioEqualizer) | System-wide equalizer, amplifier and audio visualizer for macOS. |
+| [XboxHeadsetBridge](https://github.com/zuujiscom/XboxHeadsetBridge) | Support for the PDP LVL50 Wireless Xbox headset on macOS. |
+| [Green Fork Sync](https://github.com/zuujis-craft/green-fork-sync) | Keeps forks up to date with upstream commits whose checks have passed. |
 
-## More from Zuujis
+## Built with care
 
-[Zuujis Craft](https://github.com/zuujis-craft) · [Zuujis CC0](https://github.com/zuujis-cc0) · [Personal profile](https://github.com/zuujis-owner)
+The Zuujis websites are built in Rust, with security in mind. Across our projects we also work with Swift, C, JavaScript and other tools suited to the job.
+
+<div align="center">
+
+[Zuujis](https://zuujis.com) · [Zuujis Craft](https://github.com/zuujis-craft) · [Zuujis CC0](https://github.com/zuujis-cc0) · [Personal profile](https://github.com/zuujis-owner)
+
+</div>
