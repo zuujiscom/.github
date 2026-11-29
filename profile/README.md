@@ -1,14 +1,14 @@
-## 👋 About me
+## 👋 About Zuujis
 
-I build software of all kinds — websites, native macOS apps, game servers and games. I like things that are clean, fast and made with care.
+Zuujis brings together websites, creative tools and games, with space to share visions and develop ideas with other people.
 
-- 🌍 Working on **[Zuujis](https://zuujis.com)**, a place to share visions for a better world
-- 🦀 Writing **Rust** — every Zuujis website is now Rust, from the web server up, built with security first
-- 📻 Newest: **[Zuujis Radio](https://radio.zuujis.com)**, internet radio with an equalizer that follows you from site to site and game to game
-- 🍎 Writing native **macOS** utilities in Swift and C
-- 🎮 Making games — [Machine Guardian](https://machine.zuujis.com) is a Rust + Bevy game that runs in the browser
-- 🎨 Contributing fixes to **[ArtCraft](https://github.com/storytold)**'s open-source creative apps, like PhotoCraft
-- 🔒 Most of what I build is **private** — only a small selection is public
+- 🌍 **[Zuujis](https://zuujis.com)**, a place to share visions for a better world
+- 🦀 Built with **Rust** — every Zuujis website is now Rust, from the web server up, built with security first
+- 📻 **[Zuujis Radio](https://radio.zuujis.com)**, internet radio with an equalizer that follows you from site to site and game to game
+- 🍎 Native **macOS** utilities in Swift and C
+- 🎮 Browser games — [Machine Guardian](https://machine.zuujis.com) is a Rust + Bevy game that runs in the browser
+- 🎨 [Zuujis Craft](https://github.com/zuujis-craft) hosts our Craft app forks and contributions to the [Storytold](https://github.com/storytold) projects
+- 🎁 [Zuujis CC0](https://github.com/zuujis-cc0) shares a catalogue and mirrors of public-domain creative assets
 
 ## 🌐 Websites
 
@@ -72,7 +72,7 @@ The macOS apps also have pages on [zuujis.com/open-source](https://zuujis.com/op
       <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" />
     </td>
     <td width="50%" valign="top">
-      <h3>🟢 <a href="https://github.com/zuujiscom/green-fork-sync">green-fork-sync</a></h3>
+      <h3>🟢 <a href="https://github.com/zuujis-craft/green-fork-sync">green-fork-sync</a></h3>
       GitHub Action that keeps your forks up to date, but only moves them to upstream commits whose CI checks all passed. On the <a href="https://github.com/marketplace/actions/green-fork-sync">GitHub Marketplace</a>.
       <br /><br />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -81,7 +81,7 @@ The macOS apps also have pages on [zuujis.com/open-source](https://zuujis.com/op
   </tr>
 </table>
 
-## 🛠️ Tech I use
+## 🛠️ Technologies
 
 <table>
   <tr>
@@ -94,7 +94,6 @@ The macOS apps also have pages on [zuujis.com/open-source](https://zuujis.com/op
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
       <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
     </td>
   </tr>
@@ -104,7 +103,6 @@ The macOS apps also have pages on [zuujis.com/open-source](https://zuujis.com/op
       <img src="https://img.shields.io/badge/Axum-000000?style=flat-square&logo=rust&logoColor=white" alt="Axum" />
       <img src="https://img.shields.io/badge/Leptos-EF3939?style=flat-square&logo=rust&logoColor=white" alt="Leptos" />
       <img src="https://img.shields.io/badge/Web_Audio-FF6F00?style=flat-square&logo=html5&logoColor=white" alt="Web Audio" />
-      <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
     </td>
   </tr>
   <tr>
@@ -123,3 +121,7 @@ The macOS apps also have pages on [zuujis.com/open-source](https://zuujis.com/op
     </td>
   </tr>
 </table>
+
+## More from Zuujis
+
+[Zuujis Craft](https://github.com/zuujis-craft) · [Zuujis CC0](https://github.com/zuujis-cc0) · [Personal profile](https://github.com/zuujis-owner)
