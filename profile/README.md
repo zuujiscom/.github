@@ -1,8 +1,8 @@
 ## 👋 About Zuujis
 
-Zuujis brings together websites, creative tools and games, with space to share visions and develop ideas with other people.
+Zuujis brings together websites, creative tools and games. The hub connects people with the services, communities and projects across the Zuujis ecosystem.
 
-- 🌍 **[Zuujis](https://zuujis.com)**, a place to share visions for a better world
+- 🌍 **[Zuujis](https://zuujis.com)** is the hub for the ecosystem, bringing its sites and services together
 - 🦀 Built with **Rust** — every Zuujis website is now Rust, from the web server up, built with security first
 - 📻 **[Zuujis Radio](https://radio.zuujis.com)**, internet radio with an equalizer that follows you from site to site and game to game
 - 🍎 Native **macOS** utilities in Swift and C
@@ -16,11 +16,17 @@ Zuujis brings together websites, creative tools and games, with space to share v
   <tr>
     <td width="50%" valign="top">
       <h3>🌍 <a href="https://zuujis.com">zuujis.com</a></h3>
-      A place to share visions for a better world and develop them with other people.
+      The hub for the Zuujis ecosystem: access its sites, services and shared account from one place.
     </td>
     <td width="50%" valign="top">
       <h3>📻 <a href="https://radio.zuujis.com">radio.zuujis.com</a></h3>
       Tens of thousands of internet radio stations by channel, genre and place, with a 10-band equalizer and a live spectrum. The music keeps playing as you move between the Zuujis sites and games.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>💡 <a href="https://visions.zuujis.com">visions.zuujis.com</a></h3>
+      Share visions for a better world and develop ideas with other people.
     </td>
   </tr>
   <tr>
