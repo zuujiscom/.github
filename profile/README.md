@@ -10,9 +10,17 @@
 
 ---
 
-## One hub, many places to explore
+<div align="center">
 
-[**zuujis.com**](https://zuujis.com) is the hub for the Zuujis ecosystem. It brings our sites, services and shared account together in one place.
+## Your home for Zuujis
+
+### [zuujis.com](https://zuujis.com) is the hub for the Zuujis ecosystem.
+
+Our sites, services and shared account, together in one place.
+
+</div>
+
+## Explore the ecosystem
 
 <table>
   <tr>
